@@ -1812,6 +1812,68 @@
             .client-copy-foot { font-size: .48rem; }
         }
 
+    
+        /* HARD MOBILE FIX: CLIENT WORK */
+        .mobile-work-break { display: none; }
+        @media screen and (max-width: 700px) {
+            #work .section-header {
+                width: 100%;
+                max-width: 100%;
+                overflow: visible;
+            }
+            #work .section-header h2 {
+                width: 100%;
+                max-width: 100%;
+                font-size: clamp(2.5rem, 12vw, 3.8rem);
+                line-height: .88;
+                letter-spacing: -.075em;
+                overflow-wrap: normal;
+                word-break: normal;
+            }
+            #work .section-header h2 span {
+                display: block;
+            }
+            .mobile-work-break { display: initial; }
+            #work .client-feature {
+                display: flex !important;
+                flex-direction: column !important;
+                width: 100% !important;
+                min-width: 0 !important;
+                height: auto !important;
+                min-height: 0 !important;
+            }
+            #work .client-art {
+                display: flex !important;
+                width: 100% !important;
+                min-width: 0 !important;
+                min-height: 290px !important;
+                height: 290px !important;
+                flex: 0 0 290px !important;
+                padding: 18px !important;
+            }
+            #work .client-art-center strong {
+                font-size: clamp(6rem, 26vw, 8rem) !important;
+            }
+            #work .client-copy {
+                display: flex !important;
+                width: 100% !important;
+                min-width: 0 !important;
+                padding: 30px 22px !important;
+                box-sizing: border-box !important;
+            }
+            #work .client-copy h3 {
+                font-size: clamp(2.8rem, 13vw, 3.8rem) !important;
+                overflow-wrap: normal;
+            }
+            #work .client-copy p,
+            #work .client-copy-meta,
+            #work .client-link,
+            #work .client-copy-foot {
+                width: 100% !important;
+                min-width: 0 !important;
+            }
+        }
+
     </style>
 </head>
 
@@ -2023,7 +2085,7 @@
 
                 <div class="section-header">
                     <div class="eyebrow">Selected Client Work / 001</div>
-                    <h2>Real work.<br><span>Real impact.</span></h2>
+                    <h2>Real work.<br><span>Real<br class="mobile-work-break">impact.</span></h2>
                     <p>A website built to give a local detailing business a stronger digital presence.</p>
                 </div>
 
