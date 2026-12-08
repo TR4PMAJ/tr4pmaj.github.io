@@ -2092,6 +2092,253 @@
             .hero-art { min-height: 330px; }
         }
 
+    
+        /* NEW ART-DIRECTED LAYOUT */
+        .hero {
+            min-height: 760px;
+            background:
+                radial-gradient(ellipse at 78% 52%, rgba(244,210,31,.12), transparent 38%),
+                #0b0b0b;
+        }
+        .hero-content {
+            grid-template-columns: 1.1fr .9fr;
+            align-items: center;
+            gap: 6vw;
+        }
+        .hero h1 {
+            font-size: clamp(4rem, 7.6vw, 7.8rem);
+            line-height: .88;
+            letter-spacing: -.085em;
+            max-width: 850px;
+        }
+        .hero h1 span { color: var(--yellow); }
+        .hero-art {
+            min-height: 500px;
+            background: var(--yellow);
+            box-shadow: 16px 16px 0 #252319;
+            overflow: hidden;
+        }
+        .hero-art-mark img { width: min(82%, 380px); }
+        .hero-art-top, .hero-art-bottom { font-size: .68rem; }
+        .hero-art-bottom strong { font-size: clamp(2.6rem, 4.5vw, 4.5rem); }
+        .hero-art-stamp { right: 22px; }
+        .hero-index { color: #aaa; }
+
+        .services-editorial {
+            background: #eee9df;
+            color: #151515;
+            padding: clamp(90px, 10vw, 145px) 0;
+        }
+        .services-intro {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            gap: 8vw;
+            align-items: end;
+            margin-bottom: 75px;
+        }
+        .services-editorial .eyebrow { color: #5b521f; }
+        .services-intro h2 {
+            margin-top: 22px;
+            font-size: clamp(3.5rem, 7.4vw, 7rem);
+            line-height: .84;
+            letter-spacing: -.085em;
+            font-weight: 900;
+        }
+        .services-intro h2 span { color: #9b7d00; }
+        .services-intro > p {
+            max-width: 430px;
+            padding-bottom: 8px;
+            color: #55514a;
+            font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+            line-height: 1.65;
+        }
+        .services-list { border-top: 1px solid rgba(0,0,0,.25); }
+        .service-row {
+            display: grid;
+            grid-template-columns: 70px 1fr 1fr 40px;
+            align-items: center;
+            gap: 24px;
+            padding: 30px 0;
+            border-bottom: 1px solid rgba(0,0,0,.25);
+            transition: padding .25s ease, background .25s ease;
+        }
+        .service-row:hover { padding-left: 14px; padding-right: 14px; background: rgba(255,255,255,.45); }
+        .service-index { color: #8d7400; font-size: .8rem; font-weight: 800; }
+        .service-row h3 { font-size: clamp(1.5rem, 2.5vw, 2.35rem); letter-spacing: -.055em; }
+        .service-row p { max-width: 430px; color: #625e57; font-size: .95rem; line-height: 1.65; }
+        .service-arrow { justify-self: end; color: #9b7d00; font-size: 1.5rem; }
+
+        #work {
+            background: #111;
+            padding-top: 135px;
+            padding-bottom: 145px;
+        }
+        #work .section-header {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            align-items: end;
+            gap: 25px 50px;
+            max-width: 1100px;
+            margin-bottom: 55px;
+        }
+        #work .section-header .eyebrow { grid-column: 1 / -1; }
+        #work .section-header h2 {
+            font-size: clamp(3.8rem, 7vw, 7rem);
+            line-height: .84;
+            letter-spacing: -.085em;
+        }
+        #work .section-header p { max-width: 370px; margin: 0 0 5px; }
+        .client-feature {
+            max-width: none;
+            grid-template-columns: 1.2fr .8fr;
+            min-height: 590px;
+            border: 0;
+            background: #1b1b1b;
+        }
+        .client-art {
+            min-height: 590px;
+            background:
+                linear-gradient(145deg, rgba(255,255,255,.1), transparent 55%),
+                #e0bd22;
+        }
+        .client-art-center strong { font-size: clamp(8rem, 16vw, 15rem); }
+        .client-copy { padding: clamp(36px, 5vw, 78px); }
+        .client-copy h3 { font-size: clamp(3.2rem, 5vw, 5.5rem); }
+        .client-copy p { font-size: 1.02rem; }
+
+        #pricing {
+            background: #e2c329;
+            color: #111;
+            padding: clamp(90px, 10vw, 140px) 0;
+        }
+        #pricing .eyebrow { color: #3c330d; }
+        #pricing .section-header h2 { color: #111; }
+        #pricing .section-header h2 span { color: #fff; }
+        #pricing .section-header p { color: #39320f; }
+        .pricing-grid { border: 0; gap: 14px; }
+        .pricing-card, .pricing-card.featured {
+            background: #f1e8c8;
+            color: #151515;
+            border: 1px solid rgba(0,0,0,.18);
+            padding: clamp(25px, 3vw, 42px);
+        }
+        .pricing-card.featured {
+            background: #111;
+            color: #f5f1e8;
+            transform: translateY(-14px);
+        }
+        .pricing-card.featured .pricing-name,
+        .pricing-card.featured .pricing-description,
+        .pricing-card.featured .pricing-features,
+        .pricing-card.featured .price { color: #f5f1e8; }
+        .pricing-card.featured .pricing-divider { background: rgba(255,255,255,.2); }
+        .pricing-card.featured .button { background: var(--yellow); color: #111; }
+        .pricing-card.featured .popular { background: var(--yellow); color: #111; }
+        .pricing-note { color: #40370f; }
+
+        .process-editorial { background: #141414; padding: clamp(90px, 10vw, 140px) 0; }
+        .process-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 70px;
+        }
+        .process-heading h2 {
+            margin-top: 20px;
+            font-size: clamp(3.5rem, 6vw, 6rem);
+            line-height: .86;
+            letter-spacing: -.08em;
+        }
+        .process-heading h2 span { color: var(--yellow); }
+        .process-line {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            border-top: 1px solid rgba(255,255,255,.25);
+        }
+        .process-stop {
+            position: relative;
+            padding: 34px 28px 0 0;
+            border-right: 1px solid rgba(255,255,255,.16);
+        }
+        .process-stop:not(:first-child) { padding-left: 26px; }
+        .process-stop::before {
+            content: "";
+            position: absolute;
+            top: -5px;
+            left: 0;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--yellow);
+        }
+        .process-stop span { color: var(--yellow); font-size: .75rem; font-weight: 800; }
+        .process-stop h3 { margin: 20px 0 12px; font-size: 2rem; letter-spacing: -.05em; }
+        .process-stop p { max-width: 240px; color: #aaa; line-height: 1.7; font-size: .92rem; }
+
+        #about.about {
+            background: #eee9df;
+            color: #111;
+            padding: clamp(95px, 11vw, 155px) 0;
+        }
+        #about .eyebrow { color: #665300; }
+        #about .eyebrow::before { background: #665300; }
+        .about-title h2 { font-size: clamp(3.7rem, 7vw, 7rem); line-height: .86; }
+        .about-title h2 span { color: #9b7d00; }
+        .about-copy p { color: #4b4842; font-size: 1.08rem; line-height: 1.85; }
+
+        #contact {
+            background: #e2c329;
+            color: #111;
+            padding: clamp(90px, 10vw, 140px) 0;
+        }
+        #contact .eyebrow { color: #3c330d; }
+        #contact .eyebrow::before { background: #3c330d; }
+        .quote-intro h2 { color: #111; font-size: clamp(3.7rem, 7vw, 7rem); }
+        .quote-intro h2 span { color: #fff; }
+        .quote-intro > p, .quote-detail { color: #39320f; }
+        .quote-form { background: #f1e8c8; border: 1px solid rgba(0,0,0,.2); }
+        .quote-form label { color: #252114; }
+        .quote-form input, .quote-form select, .quote-form textarea {
+            background: #fffdf7;
+            color: #151515;
+            border: 1px solid rgba(0,0,0,.2);
+            border-radius: 0;
+        }
+        .quote-form .button { background: #111; color: #f5f1e8; }
+        .form-note { color: #6c6240; }
+
+        @media (max-width: 900px) {
+            .hero-content { grid-template-columns: 1fr; }
+            .hero-art { justify-self: start; max-width: 650px; }
+            .services-intro { grid-template-columns: 1fr; gap: 24px; }
+            #work .section-header { grid-template-columns: 1fr; }
+            .client-feature { grid-template-columns: 1fr; }
+            .client-art { min-height: 390px; height: 390px; }
+            .pricing-grid { grid-template-columns: 1fr; }
+            .pricing-card.featured { transform: none; }
+            .process-line { grid-template-columns: 1fr 1fr; row-gap: 35px; }
+            .process-stop:nth-child(3) { padding-left: 0; }
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: clamp(3.3rem, 13vw, 5.4rem); }
+            .hero-art { min-height: 330px; }
+            .service-row { grid-template-columns: 34px 1fr 28px; gap: 12px; padding: 24px 0; }
+            .service-row h3 { font-size: 1.35rem; }
+            .service-row p { grid-column: 2 / 3; font-size: .88rem; }
+            .service-arrow { grid-column: 3; grid-row: 1; }
+            .client-art { min-height: 300px; height: 300px; }
+            .process-heading { display: block; }
+            .process-line { grid-template-columns: 1fr; gap: 0; }
+            .process-stop, .process-stop:not(:first-child) {
+                padding: 24px 0 28px 24px;
+                border-right: 0;
+                border-left: 1px solid rgba(255,255,255,.2);
+            }
+            .process-stop::before { left: -5px; top: 28px; }
+            .process-stop h3 { margin: 8px 0; }
+        }
+
     </style>
 </head>
 
@@ -2167,8 +2414,9 @@
                     <div class="eyebrow">Lynx & Co. Web Studio / 001</div>
 
                     <h1>
-                        Websites with<br>
-                        <span>a point of view.</span>
+                        Good work<br>
+                        deserves a<br>
+                        <span>great website.</span>
                     </h1>
 
                     <p class="hero-description">
@@ -2221,61 +2469,36 @@
 
         
 
-        <section id="services">
-
+        <section id="services" class="services-editorial">
             <div class="container">
-
-                <div class="section-header">
-                    <div class="eyebrow">What We Do</div>
-                    <h2>
-                        Good websites do
-                        more than
-                        <span>look good.</span>
-                    </h2>
-                    <p>
-                        We handle the design and the build, so your website feels considered and works properly on the devices your customers use.
-                    </p>
+                <div class="services-intro">
+                    <div>
+                        <div class="eyebrow">What we can do</div>
+                        <h2>Good design.<br><span>Solid build.</span></h2>
+                    </div>
+                    <p>From the first sketch to the final click, we make websites that feel like they belong to your business.</p>
                 </div>
-
-                <div class="services-grid">
-
-                    <article class="service-card">
-                        <div class="service-number">01 / DESIGN</div>
-                        <div>
-                            <h3>Website Design</h3>
-                            <p>
-                                Clean, modern websites designed around your
-                                business, your brand, and the customers you want to reach.
-                            </p>
-                        </div>
+                <div class="services-list">
+                    <article class="service-row">
+                        <span class="service-index">01</span>
+                        <h3>Website design</h3>
+                        <p>A look and feel that fits your brand, speaks to your customers, and makes the right first impression.</p>
+                        <span class="service-arrow">↗</span>
                     </article>
-
-                    <article class="service-card">
-                        <div class="service-number">02 / EXPERIENCE</div>
-                        <div>
-                            <h3>Mobile Design</h3>
-                            <p>
-                                Responsive experiences built to look sharp and
-                                work smoothly across phones, tablets, and desktops.
-                            </p>
-                        </div>
+                    <article class="service-row">
+                        <span class="service-index">02</span>
+                        <h3>Responsive development</h3>
+                        <p>A site that works properly on phones, tablets, and desktops—not just on the screen it was built on.</p>
+                        <span class="service-arrow">↗</span>
                     </article>
-
-                    <article class="service-card">
-                        <div class="service-number">03 / VISIBILITY</div>
-                        <div>
-                            <h3>SEO Foundations</h3>
-                            <p>
-                                Search-friendly structure and essential on-page
-                                setup to help customers discover your business online.
-                            </p>
-                        </div>
+                    <article class="service-row">
+                        <span class="service-index">03</span>
+                        <h3>SEO essentials</h3>
+                        <p>The important foundations: page titles, descriptions, structure, and a site search engines can understand.</p>
+                        <span class="service-arrow">↗</span>
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
         <section id="work">
@@ -2485,104 +2708,31 @@
 
         </section>
 
-        <section id="process">
-
+        <section id="process" class="process-editorial">
             <div class="container">
-
-                <div class="section-header">
-
-                    <div class="eyebrow">
-                        Our Process
-                    </div>
-
-                    <h2>
-                        A clear process.
-                        <span>No guesswork.</span>
-                    </h2>
-
-                    <p>
-                        We keep projects straightforward: understand the business, agree on the direction, build it, then launch.
-                    </p>
-
+                <div class="process-heading">
+                    <div class="eyebrow">How it comes together</div>
+                    <h2>No mystery.<br><span>Just good work.</span></h2>
                 </div>
-
-                <div class="process-grid">
-
-                    <div class="process-step">
-
-                        <div class="process-number">
-                            01
-                        </div>
-
-                        <h3>
-                            Discover
-                        </h3>
-
-                        <p>
-                            We learn about your business,
-                            your goals, and the customers
-                            you want to reach.
-                        </p>
-
-                    </div>
-
-                    <div class="process-step">
-
-                        <div class="process-number">
-                            02
-                        </div>
-
-                        <h3>
-                            Design
-                        </h3>
-
-                        <p>
-                            We create a visual direction
-                            that fits your brand and makes
-                            a strong first impression.
-                        </p>
-
-                    </div>
-
-                    <div class="process-step">
-
-                        <div class="process-number">
-                            03
-                        </div>
-
-                        <h3>
-                            Build
-                        </h3>
-
-                        <p>
-                            Your design becomes a responsive,
-                            polished website built for real users.
-                        </p>
-
-                    </div>
-
-                    <div class="process-step">
-
-                        <div class="process-number">
-                            04
-                        </div>
-
-                        <h3>
-                            Launch
-                        </h3>
-
-                        <p>
-                            We make sure everything is ready
-                            before putting your new website
-                            in front of customers.
-                        </p>
-
-                    </div>
-
+                <div class="process-line">
+                    <article class="process-stop">
+                        <span>01</span><h3>Talk</h3>
+                        <p>We get to know your business, what you need, and who you're trying to reach.</p>
+                    </article>
+                    <article class="process-stop">
+                        <span>02</span><h3>Shape</h3>
+                        <p>We map out the pages and visual direction before getting deep into the build.</p>
+                    </article>
+                    <article class="process-stop">
+                        <span>03</span><h3>Make</h3>
+                        <p>We bring the design to life, check it across screens, and refine the details.</p>
+                    </article>
+                    <article class="process-stop">
+                        <span>04</span><h3>Launch</h3>
+                        <p>We publish the site and make sure the important pieces are ready to go.</p>
+                    </article>
                 </div>
-
             </div>
-
         </section>
 
         <section id="about" class="about">
