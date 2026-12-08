@@ -2339,6 +2339,51 @@
             .process-stop h3 { margin: 8px 0; }
         }
 
+    
+        /* YELLOW MOVING BREAK BETWEEN HERO AND SERVICES */
+        .services-marquee {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            overflow: hidden;
+            padding: 19px 0 17px;
+            background: #f4d21f;
+            color: #101010;
+            border-top: 1px solid #101010;
+            border-bottom: 1px solid #101010;
+            transform: rotate(-1.1deg) scale(1.025);
+            transform-origin: center;
+        }
+        .services-marquee-track {
+            display: flex;
+            align-items: center;
+            width: max-content;
+            gap: 34px;
+            white-space: nowrap;
+            animation: services-marquee-scroll 27s linear infinite;
+            font-size: clamp(.72rem, 1.1vw, .9rem);
+            font-weight: 900;
+            letter-spacing: 2.4px;
+        }
+        .services-marquee-track b {
+            font-size: 1.25rem;
+            font-weight: 500;
+        }
+        @keyframes services-marquee-scroll {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+        .services-marquee:hover .services-marquee-track {
+            animation-play-state: paused;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .services-marquee-track { animation: none; }
+        }
+        @media (max-width: 600px) {
+            .services-marquee { padding: 15px 0 13px; }
+            .services-marquee-track { gap: 22px; letter-spacing: 1.7px; }
+        }
+
     </style>
 </head>
 
@@ -2468,6 +2513,17 @@
         </section>
 
         
+
+        <div class="services-marquee" aria-label="Lynx and Co. design and development">
+            <div class="services-marquee-track">
+                <span>GOOD DESIGN GETS NOTICED</span><b>✳</b>
+                <span>BUILT WITH PURPOSE</span><b>✳</b>
+                <span>MADE TO MOVE BUSINESS FORWARD</span><b>✳</b>
+                <span>GOOD DESIGN GETS NOTICED</span><b>✳</b>
+                <span>BUILT WITH PURPOSE</span><b>✳</b>
+                <span>MADE TO MOVE BUSINESS FORWARD</span><b>✳</b>
+            </div>
+        </div>
 
         <section id="services" class="services-editorial">
             <div class="container">
