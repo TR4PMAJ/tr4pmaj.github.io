@@ -2663,6 +2663,180 @@
             .review-list-heading h3 { font-size: 2.2rem; }
         }
 
+    
+        /* MOBILE POLISH — prevent overflow, oversized gaps, and low contrast */
+        @media (max-width: 700px) {
+            .nav-inner {
+                width: 92%;
+                gap: 10px;
+            }
+            nav ul {
+                width: 100%;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px 17px;
+                padding: 0 0 5px;
+            }
+            nav a {
+                font-size: .76rem;
+            }
+            .nav-cta {
+                padding: 7px 10px;
+            }
+
+            .hero {
+                min-height: 0;
+                height: auto;
+            }
+            .hero-index {
+                position: static;
+                width: 90%;
+                margin: 20px auto 0;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                gap: 8px 16px;
+                font-size: .58rem;
+            }
+            .hero-content {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 30px;
+                padding: 54px 0 48px;
+            }
+            .hero-copy {
+                min-width: 0;
+            }
+            .hero h1 {
+                max-width: 100%;
+                font-size: clamp(2.85rem, 11.8vw, 4.4rem);
+                line-height: .92;
+                letter-spacing: -.075em;
+                overflow-wrap: anywhere;
+            }
+            .hero-description {
+                max-width: 100%;
+                margin: 22px 0 25px;
+            }
+            .lynx-tagline {
+                margin: -8px 0 24px;
+                font-size: .68rem;
+                line-height: 1.5;
+            }
+            .hero-bottom {
+                flex-wrap: wrap;
+                margin-top: 32px;
+                gap: 10px;
+            }
+            .hero-art {
+                width: 100%;
+                max-width: 100%;
+                min-height: clamp(270px, 78vw, 350px);
+                height: clamp(270px, 78vw, 350px);
+                justify-self: stretch;
+                margin: 0;
+            }
+            .hero-art-mark img {
+                width: min(72%, 280px);
+                max-height: 220px;
+                object-fit: contain;
+            }
+
+            .services-intro {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 22px;
+                margin-bottom: 45px;
+            }
+            .services-intro h2 {
+                font-size: clamp(2.65rem, 11vw, 4.25rem);
+                line-height: .9;
+                letter-spacing: -.08em;
+                overflow-wrap: anywhere;
+            }
+            .services-intro > p {
+                max-width: 100%;
+            }
+            #work .section-header h2 {
+                font-size: clamp(2.6rem, 11vw, 4.2rem) !important;
+                overflow-wrap: anywhere;
+            }
+            #work .client-copy h3 {
+                font-size: clamp(2.7rem, 11.5vw, 3.8rem) !important;
+                overflow-wrap: anywhere;
+            }
+
+            .reviews-layout {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 28px;
+                padding: 42px 0;
+            }
+            .reviews-layout h2 {
+                font-size: clamp(2.9rem, 11.8vw, 4.35rem);
+                line-height: .9;
+                overflow-wrap: anywhere;
+            }
+            .review-content-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 42px;
+            }
+            .review-list-heading {
+                flex-wrap: wrap;
+                align-items: flex-start;
+            }
+
+            .quote-layout {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 34px;
+            }
+            .quote-intro h2 {
+                font-size: clamp(2.8rem, 11.5vw, 4.35rem);
+                line-height: .92;
+                overflow-wrap: anywhere;
+            }
+            .quote-detail,
+            .quote-detail strong {
+                color: #29230f;
+            }
+            .quote-form {
+                width: 100%;
+                min-width: 0;
+                padding: clamp(20px, 6vw, 30px);
+            }
+            .quote-form .form-row {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0;
+            }
+
+            .pricing-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 14px;
+            }
+            .pricing-card,
+            .pricing-card.featured {
+                width: 100%;
+                min-width: 0;
+                padding: 26px 22px;
+                transform: none;
+            }
+            .pricing-card:not(.featured) .pricing-features {
+                color: #39352e;
+            }
+            .pricing-card:not(.featured) .pricing-features li {
+                color: #39352e;
+            }
+            .pricing-card:not(.featured) .pricing-description {
+                color: #514b40;
+            }
+        }
+
+        @media (max-width: 380px) {
+            nav ul { gap: 9px 12px; }
+            nav a { font-size: .7rem; }
+            .container { width: 90%; }
+            .hero h1 { font-size: clamp(2.65rem, 11vw, 3.4rem); }
+            .hero-art { min-height: 270px; height: 270px; }
+            .quote-form { padding: 19px 16px; }
+        }
+
     </style>
 </head>
 
