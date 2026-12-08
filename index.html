@@ -2388,7 +2388,88 @@
             .services-marquee-group { gap: 22px; padding-right: 22px; letter-spacing: 1.7px; }
         }
         html, body { overflow-x: hidden; }
-        </style>
+        
+        /* REVIEWS SECTION */
+        .reviews-editorial {
+            padding: clamp(90px, 10vw, 145px) 0;
+            background: #f0eadf;
+            color: #111;
+        }
+        .reviews-topline {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding-bottom: 22px;
+            border-bottom: 1px solid rgba(0,0,0,.25);
+        }
+        .reviews-editorial .eyebrow { color: #695600; }
+        .reviews-editorial .eyebrow::before { background: #695600; }
+        .reviews-index, .reviews-foot {
+            color: #6c675d;
+            font-size: .62rem;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+        }
+        .reviews-layout {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            gap: 8vw;
+            align-items: center;
+            padding: 70px 0 62px;
+        }
+        .reviews-layout h2 {
+            margin: 0;
+            font-size: clamp(4rem, 8vw, 8rem);
+            line-height: .82;
+            letter-spacing: -.09em;
+            font-weight: 900;
+        }
+        .reviews-layout h2 span { color: #a88900; }
+        .reviews-message { max-width: 490px; }
+        .reviews-message p { color: #5a554c; font-size: 1rem; line-height: 1.8; }
+        .reviews-message .reviews-lead {
+            margin-bottom: 18px;
+            color: #171717;
+            font-size: clamp(1.25rem, 2vw, 1.7rem);
+            line-height: 1.35;
+            font-weight: 700;
+            letter-spacing: -.035em;
+        }
+        .reviews-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            margin-top: 32px;
+            padding: 17px 0;
+            border-top: 1px solid rgba(0,0,0,.3);
+            border-bottom: 1px solid rgba(0,0,0,.3);
+            color: #111;
+            font-size: .82rem;
+            font-weight: 900;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .reviews-link b { color: #9b7d00; font-size: 1.4rem; }
+        .reviews-foot {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(0,0,0,.25);
+        }
+        @media (max-width: 800px) {
+            .reviews-layout { grid-template-columns: 1fr; gap: 35px; padding: 50px 0; }
+            .reviews-layout h2 { font-size: clamp(3.8rem, 13vw, 6rem); }
+        }
+        @media (max-width: 520px) {
+            .reviews-topline { align-items: flex-start; flex-direction: column; }
+            .reviews-foot { font-size: .52rem; }
+        }
+
+    </style>
 </head>
 
 <body>
@@ -2436,6 +2517,10 @@
 
                 <li>
                     <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#reviews">Reviews</a>
                 </li>
 
                 <li>
@@ -2830,6 +2915,29 @@
 
             </div>
 
+        </section>
+
+        <section id="reviews" class="reviews-editorial">
+            <div class="container">
+                <div class="reviews-topline">
+                    <span class="eyebrow">A good word goes a long way</span>
+                    <span class="reviews-index">CLIENT FEEDBACK / 001</span>
+                </div>
+                <div class="reviews-layout">
+                    <h2>Don't just<br>take <span>our word.</span></h2>
+                    <div class="reviews-message">
+                        <p class="reviews-lead">We're making room for the people we've worked with to share their experience.</p>
+                        <p>Every project is a collaboration. If we've built something together, we'd love to hear what you thought of the process and the finished site.</p>
+                        <a href="mailto:majperry2025@gmail.com?subject=Lynx%20%26%20Co.%20Client%20Feedback" class="reviews-link">
+                            <span>Share your experience</span><b>↗</b>
+                        </a>
+                    </div>
+                </div>
+                <div class="reviews-foot">
+                    <span>REAL CLIENTS. HONEST FEEDBACK.</span>
+                    <span>MORE TO COME</span>
+                </div>
+            </div>
         </section>
 
         <section id="contact">
