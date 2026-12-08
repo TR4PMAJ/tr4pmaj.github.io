@@ -1643,6 +1643,175 @@
             .ticker-track, .hero-art, .hero-art-orbit { animation: none !important; }
         }
 
+    
+        /* CLIENT WORK — CLEAN CASE STUDY LAYOUT */
+        #work .section-header { max-width: 900px; }
+        #work .section-header h2 { max-width: 760px; }
+        .client-feature {
+            display: grid;
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+            width: 100%;
+            min-height: 490px;
+            border: 1px solid rgba(255,255,255,.16);
+            background: #090909;
+            overflow: hidden;
+        }
+        .client-art {
+            min-width: 0;
+            min-height: 490px;
+            padding: 24px 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            color: #090909;
+            background:
+                radial-gradient(circle at 50% 48%, rgba(255,255,255,.32), transparent 45%),
+                repeating-linear-gradient(135deg, rgba(0,0,0,.035) 0 1px, transparent 1px 13px),
+                #f4d21f;
+        }
+        .client-art::before, .client-art::after {
+            content: "";
+            position: absolute;
+            width: 430px;
+            height: 430px;
+            border: 1px solid rgba(0,0,0,.22);
+            border-radius: 50%;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%,-50%);
+            pointer-events: none;
+        }
+        .client-art::after { width: 330px; height: 330px; }
+        .client-art-top, .client-art-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            position: relative;
+            z-index: 1;
+            font-size: .58rem;
+            line-height: 1.5;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+        }
+        .client-art-center {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transform: rotate(-4deg);
+        }
+        .client-art-kicker { font-size: .62rem; letter-spacing: 4px; font-weight: 900; }
+        .client-art-center strong {
+            font-size: clamp(7rem, 15vw, 13rem);
+            line-height: .78;
+            letter-spacing: -.13em;
+            font-weight: 1000;
+        }
+        .client-art-center strong span { color: #fff; -webkit-text-stroke: 2px #090909; }
+        .client-art-rule { width: 75%; height: 5px; background: #090909; margin: 20px 0 12px; }
+        .client-art-sub { font-size: .72rem; letter-spacing: 3px; font-weight: 900; }
+        .client-art-bottom { align-items: flex-end; }
+        .client-art-number { font-size: .7rem; }
+        .client-copy {
+            min-width: 0;
+            padding: clamp(30px, 5vw, 66px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .client-copy-meta {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding-bottom: 22px;
+            margin-bottom: 34px;
+            border-bottom: 1px solid var(--border);
+            color: #858585;
+            font-size: .58rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+        }
+        .client-live { color: var(--yellow); white-space: nowrap; }
+        .client-live i {
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            margin-right: 7px;
+            border-radius: 50%;
+            background: var(--yellow);
+            box-shadow: 0 0 12px rgba(244,210,31,.65);
+        }
+        .client-copy .work-type { margin-bottom: 16px; }
+        .client-copy h3 {
+            margin: 0 0 20px;
+            font-size: clamp(2.7rem, 4.5vw, 4.6rem);
+            line-height: .88;
+            letter-spacing: -.085em;
+            font-weight: 900;
+        }
+        .client-copy h3 span { color: var(--yellow); }
+        .client-copy p {
+            max-width: 440px;
+            margin: 0;
+            color: #a5a5a5;
+            font-size: .96rem;
+            line-height: 1.8;
+        }
+        .client-link {
+            width: 100%;
+            margin-top: 32px;
+            padding: 17px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            border-top: 1px solid rgba(255,255,255,.22);
+            border-bottom: 1px solid rgba(255,255,255,.22);
+            color: #f5f5f5;
+            text-decoration: none;
+            font-size: .76rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: color .2s ease, border-color .2s ease;
+        }
+        .client-link b { color: var(--yellow); font-size: 1.3rem; }
+        .client-link:hover { color: var(--yellow); border-color: var(--yellow); }
+        .client-copy-foot {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 30px;
+            color: #626262;
+            font-size: .54rem;
+            letter-spacing: 1.3px;
+            font-weight: 800;
+        }
+        @media (max-width: 900px) {
+            .client-feature { grid-template-columns: 1fr; }
+            .client-art { min-height: 390px; }
+            .client-art-center strong { font-size: clamp(7rem, 23vw, 12rem); }
+            .client-copy { padding: 38px; }
+        }
+        @media (max-width: 600px) {
+            #work .section-header h2 { font-size: clamp(3rem, 13vw, 5rem); }
+            .client-art { min-height: 300px; padding: 18px; }
+            .client-art-center strong { font-size: 7rem; }
+            .client-art-sub { font-size: .55rem; letter-spacing: 2px; }
+            .client-copy { padding: 28px 22px; }
+            .client-copy-meta { font-size: .5rem; margin-bottom: 25px; }
+            .client-copy h3 { font-size: 3rem; }
+            .client-copy-foot { font-size: .48rem; }
+        }
+
     </style>
 </head>
 
@@ -1853,82 +2022,52 @@
             <div class="container">
 
                 <div class="section-header">
+                    <div class="eyebrow">Selected Client Work / 001</div>
+                    <h2>Real work.<br><span>Real impact.</span></h2>
+                    <p>A website built to give a local detailing business a stronger digital presence.</p>
+                </div>
 
-                    <div class="eyebrow">
-                        Client Work
+                <article class="client-feature">
+
+                    <div class="client-art">
+                        <div class="client-art-top">
+                            <span>LYNX & CO. / CASE STUDY 001</span>
+                            <span>2026</span>
+                        </div>
+                        <div class="client-art-center">
+                            <span class="client-art-kicker">AUTO DETAILING</span>
+                            <strong>P<span>B</span>D.</strong>
+                            <div class="client-art-rule"></div>
+                            <span class="client-art-sub">PRETTY BOY DETAILING</span>
+                        </div>
+                        <div class="client-art-bottom">
+                            <span>DESIGNED<br>TO STAND OUT.</span>
+                            <span class="client-art-number">01 — 01</span>
+                        </div>
                     </div>
 
-                    <h2>
-                        Built for real
-                        <span>businesses.</span>
-                    </h2>
-
-                    <p>
-                        A look at a website created for a real local business.
-                    </p>
-
-                </div>
-
-                <div class="work-grid">
-
-                    <article class="work-card featured-work">
-
-                        <div class="project-preview auto">
-
-                            <div class="browser">
-
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span>
-                                    <span class="browser-dot"></span>
-                                    <span class="browser-dot"></span>
-                                </div>
-
-                                <div class="preview-page">
-
-                                    <h4>
-                                        Pretty Boy Detailing
-                                    </h4>
-
-                                    <div class="preview-line"></div>
-                                    <div class="preview-line short"></div>
-                                    <div class="preview-button"></div>
-
-                                </div>
-
-                            </div>
-
+                    <div class="client-copy">
+                        <div class="client-copy-meta">
+                            <span>01 / CLIENT PROJECT</span>
+                            <span class="client-live"><i></i> LIVE WEBSITE</span>
                         </div>
-
-                        <div class="work-info">
-
-                            <div class="work-type">
-                                Auto Detailing · Client Website
-                            </div>
-
-                            <h3>
-                                Pretty Boy Detailing
-                            </h3>
-
-                            <p>
-                                A custom website built for an auto detailing business,
-                                with service information, booking inquiries, and a
-                                polished online presence.
-                            </p>
-
-                            <a
-                                href="https://prettyboy-detailing.com/"
-                                class="button"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                Visit Live Website →
-                            </a>
-
+                        <div class="work-type">Website design · Development</div>
+                        <h3>Pretty Boy<br><span>Detailing.</span></h3>
+                        <p>
+                            A custom website created for an auto detailing business.
+                            Built to showcase its services, make it easier for customers
+                            to get in touch, and give the brand a stronger online presence.
+                        </p>
+                        <a href="https://prettyboy-detailing.com/" class="client-link" target="_blank" rel="noopener noreferrer">
+                            <span>Explore the live website</span><b>↗</b>
+                        </a>
+                        <div class="client-copy-foot">
+                            <span>STRATEGY / DESIGN / BUILD</span>
+                            <span>LYNX & CO.</span>
                         </div>
+                    </div>
 
-                    </article>
-
-                </div>
+                </article>
 
             </div>
 
