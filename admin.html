@@ -170,7 +170,7 @@
                 setStatus("Sending your secure sign-in link…");
                 const { error } = await client.auth.signInWithOtp({
                     email,
-                    options: { emailRedirectTo: "https://tr4pmaj.github.io/admin.html" }
+                    options: { emailRedirectTo: "https://lynxwebstudio.com/admin.html" }
                 });
                 submit.disabled = false;
                 setStatus(error ? error.message : "Check your inbox for the sign-in link. Open it in this browser to access the review queue.", !!error);
