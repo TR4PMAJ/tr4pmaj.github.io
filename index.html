@@ -2340,12 +2340,13 @@
         }
 
     
-        /* FULL-BLEED YELLOW MOVING BREAK */
+        /* FULL-BLEED MARQUEE — CONTINUOUS MOTION */
         .services-marquee {
             position: relative;
-            z-index: 2;
+            z-index: 5;
+            display: block;
             width: 100vw;
-            max-width: 100vw;
+            max-width: none;
             margin-left: calc(50% - 50vw);
             overflow: hidden;
             padding: 21px 0 19px;
@@ -2354,14 +2355,17 @@
             border: 0;
             transform: none;
             box-sizing: border-box;
+            isolation: isolate;
         }
         .services-marquee-track {
             display: flex;
+            flex-wrap: nowrap;
             width: max-content;
+            min-width: max-content;
             align-items: center;
             white-space: nowrap;
             will-change: transform;
-            animation: services-marquee-scroll 18s linear infinite;
+            animation: lynx-marquee 12s linear infinite !important;
         }
         .services-marquee-group {
             display: flex;
@@ -2374,25 +2378,16 @@
             font-weight: 900;
             letter-spacing: 2.4px;
         }
-        .services-marquee-group b {
-            font-size: 1.25rem;
-            font-weight: 500;
-        }
-        @keyframes services-marquee-scroll {
-            from { transform: translate3d(0,0,0); }
-            to { transform: translate3d(-50%,0,0); }
-        }
-        .services-marquee:hover .services-marquee-track {
-            animation-play-state: paused;
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .services-marquee-track { animation: none; }
+        .services-marquee-group b { font-size: 1.25rem; font-weight: 500; }
+        @keyframes lynx-marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
         }
         @media (max-width: 600px) {
             .services-marquee { padding: 16px 0 14px; }
             .services-marquee-group { gap: 22px; padding-right: 22px; letter-spacing: 1.7px; }
         }
-        html, body { overflow-x: clip; }
+        html, body { overflow-x: hidden; }
         </style>
 </head>
 
