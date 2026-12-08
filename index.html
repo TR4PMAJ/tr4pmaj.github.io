@@ -1959,6 +1959,139 @@
             #work .client-copy h3 { font-size: 2.8rem !important; }
         }
 
+    
+        /* REFINED STUDIO DIRECTION — LESS TEMPLATE, MORE CRAFT */
+        body { background: #0c0c0c; }
+        .lynx-background { opacity: .055; filter: blur(2px) grayscale(100%); }
+        .hero {
+            min-height: 720px;
+            background: #0c0c0c;
+        }
+        .hero::after { opacity: .18; background-size: 110px 110px; }
+        .hero-content {
+            grid-template-columns: 1.05fr .95fr;
+            gap: clamp(40px, 7vw, 110px);
+            padding-top: 105px;
+            padding-bottom: 105px;
+        }
+        .hero h1 {
+            max-width: 760px;
+            font-size: clamp(3.7rem, 7.2vw, 7rem);
+            line-height: .92;
+            letter-spacing: -.075em;
+            text-transform: none;
+            font-weight: 800;
+        }
+        .hero h1 span {
+            -webkit-text-stroke: 0;
+            text-shadow: none;
+            color: var(--yellow);
+        }
+        .hero-art {
+            min-height: 430px;
+            max-width: 520px;
+            justify-self: end;
+            width: 100%;
+            transform: rotate(0);
+            box-shadow: 10px 10px 0 rgba(255,255,255,.06);
+            animation: none;
+        }
+        .hero-art::before { width: 360px; height: 360px; }
+        .hero-art::after { width: 270px; height: 270px; }
+        .hero-art-mark img { width: min(70%, 330px); }
+        .hero-art-orbit { animation: none; }
+        .hero-art-orbit.orbit-two { display: none; }
+        .hero-art-stamp { transform: rotate(4deg); }
+        .hero-index { letter-spacing: 1.4px; }
+        .hero-side-note { display: none; }
+        .hero-bottom { margin-top: 54px; }
+        section { padding: clamp(85px, 9vw, 125px) 0; }
+        .section-header h2 {
+            font-size: clamp(2.7rem, 5.2vw, 5rem);
+            line-height: .98;
+            letter-spacing: -.06em;
+            text-transform: none;
+            font-weight: 800;
+        }
+        .services-grid { gap: 0; }
+        .service-card {
+            min-height: 270px;
+            padding: 30px;
+            background: transparent;
+            border-radius: 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            border-right: 1px solid var(--border);
+        }
+        .service-card:hover {
+            transform: none;
+            background: rgba(244,210,31,.06);
+            border-color: rgba(244,210,31,.35);
+            color: var(--white);
+        }
+        .service-card:hover .service-number { color: var(--yellow); }
+        .service-card:hover p { color: #aaa; }
+        .service-card h3 { font-size: 1.45rem; letter-spacing: -.035em; }
+        #work .section-header h2 { text-transform: none; }
+        .client-feature {
+            max-width: 1080px;
+            margin: 0 auto;
+            border: 1px solid rgba(255,255,255,.15);
+            background: #101010;
+        }
+        .client-art {
+            background:
+                linear-gradient(145deg, rgba(255,255,255,.09), transparent 55%),
+                #d9b719;
+        }
+        .client-art::before, .client-art::after { opacity: .45; }
+        .client-art-center { transform: none; }
+        .client-art-center strong {
+            font-size: clamp(6rem, 11vw, 10rem);
+            letter-spacing: -.1em;
+        }
+        .client-copy h3 {
+            text-transform: none;
+            font-weight: 800;
+            letter-spacing: -.065em;
+        }
+        .client-copy h3 span { color: var(--yellow); }
+        .client-link { text-transform: none; letter-spacing: .4px; }
+        .pricing-card, .pricing-card.featured {
+            border-radius: 0;
+            background: #101010;
+            color: var(--white);
+        }
+        .pricing-card.featured {
+            border-top: 2px solid var(--yellow);
+            background: #14130e;
+        }
+        .pricing-card.featured .pricing-description,
+        .pricing-card.featured .pricing-features,
+        .pricing-card.featured .pricing-name,
+        .pricing-card.featured .price { color: var(--white); }
+        .pricing-card.featured .pricing-divider { background: var(--border-strong); }
+        .pricing-card.featured .button { background: var(--yellow); color: #090909; }
+        .pricing-card.featured .popular { background: var(--yellow); color: #090909; }
+        .process-number { font-size: 2rem; }
+        .about-title h2, .quote-intro h2 {
+            text-transform: none;
+            letter-spacing: -.065em;
+            line-height: .95;
+        }
+        .about { background: #d9b719; }
+        .about-title h2 span { color: #fff; }
+        .button { text-transform: none; letter-spacing: .3px; }
+        .nav-cta { text-transform: none; letter-spacing: .4px; }
+        @media (max-width: 900px) {
+            .hero-content { grid-template-columns: 1fr; }
+            .hero-art { justify-self: start; max-width: 600px; }
+        }
+        @media (max-width: 700px) {
+            .hero h1 { font-size: clamp(3.3rem, 13vw, 5.4rem); }
+            .hero-art { min-height: 330px; }
+        }
+
     </style>
 </head>
 
@@ -2034,23 +2167,22 @@
                     <div class="eyebrow">Lynx & Co. Web Studio / 001</div>
 
                     <h1>
-                        MAKE<br>
-                        <span>NOISE.</span><br>
-                        ONLINE.
+                        Websites with<br>
+                        <span>a point of view.</span>
                     </h1>
 
                     <p class="hero-description">
-                        We build distinctive websites for businesses
-                        that refuse to blend in. Strategy, design, and
-                        development—with a little more personality.
+                        Lynx & Co. is a small web studio creating thoughtful,
+                        well-built websites for businesses that want
+                        to look as good online as they do in person.
                     </p>
 
                     <div class="hero-actions">
                         <a href="#contact" class="button">
-                            Start a project <span>↗</span>
+                            Talk about a project <span>↗</span>
                         </a>
                         <a href="#work" class="button button-outline">
-                            Explore the work <span>↓</span>
+                            See our work <span>↓</span>
                         </a>
                     </div>
 
@@ -2087,11 +2219,7 @@
 
         </section>
 
-        <div class="ticker" aria-label="Lynx and Co. services">
-            <div class="ticker-track">
-                <span>DESIGN WITH INTENT</span><i>✳</i><span>BUILD WITH PURPOSE</span><i>✳</i><span>STAND OUT ONLINE</span><i>✳</i><span>DESIGN WITH INTENT</span><i>✳</i><span>BUILD WITH PURPOSE</span><i>✳</i><span>STAND OUT ONLINE</span><i>✳</i>
-            </div>
-        </div>
+        
 
         <section id="services">
 
@@ -2100,13 +2228,12 @@
                 <div class="section-header">
                     <div class="eyebrow">What We Do</div>
                     <h2>
-                        Built for businesses
-                        ready to
-                        <span>stand out.</span>
+                        Good websites do
+                        more than
+                        <span>look good.</span>
                     </h2>
                     <p>
-                        Creative thinking and practical development
-                        to give your business a stronger presence online.
+                        We handle the design and the build, so your website feels considered and works properly on the devices your customers use.
                     </p>
                 </div>
 
@@ -2156,16 +2283,16 @@
             <div class="container">
 
                 <div class="section-header">
-                    <div class="eyebrow">Selected Client Work / 001</div>
-                    <h2>Real work.<br><span>Real<br class="mobile-work-break">impact.</span></h2>
-                    <p>A website built to give a local detailing business a stronger digital presence.</p>
+                    <div class="eyebrow">A recent project</div>
+                    <h2>A closer look at<br><span>our work.</span></h2>
+                    <p>A custom website for Pretty Boy Detailing, built around the business and the services it offers.</p>
                 </div>
 
                 <article class="client-feature">
 
                     <div class="client-art">
                         <div class="client-art-top">
-                            <span>LYNX & CO. / CASE STUDY 001</span>
+                            <span>LYNX & CO. / CLIENT PROJECT</span>
                             <span>2026</span>
                         </div>
                         <div class="client-art-center">
@@ -2175,7 +2302,7 @@
                             <span class="client-art-sub">PRETTY BOY DETAILING</span>
                         </div>
                         <div class="client-art-bottom">
-                            <span>DESIGNED<br>TO STAND OUT.</span>
+                            <span>PRETTY BOY<br>DETAILING</span>
                             <span class="client-art-number">01 — 01</span>
                         </div>
                     </div>
@@ -2188,9 +2315,7 @@
                         <div class="work-type">Website design · Development</div>
                         <h3>Pretty Boy<br><span>Detailing.</span></h3>
                         <p>
-                            A custom website created for an auto detailing business.
-                            Built to showcase its services, make it easier for customers
-                            to get in touch, and give the brand a stronger online presence.
+                            We worked with Pretty Boy Detailing to build a website that introduces the business, presents its services clearly, and gives potential customers a straightforward way to get in touch.
                         </p>
                         <a href="https://prettyboy-detailing.com/" class="client-link" target="_blank" rel="noopener noreferrer">
                             <span>Explore the live website</span><b>↗</b>
@@ -2371,13 +2496,12 @@
                     </div>
 
                     <h2>
-                        Simple process.
-                        <span>Strong result.</span>
+                        A clear process.
+                        <span>No guesswork.</span>
                     </h2>
 
                     <p>
-                        From the first conversation to the finished
-                        website, we keep the process clear and focused.
+                        We keep projects straightforward: understand the business, agree on the direction, build it, then launch.
                     </p>
 
                 </div>
@@ -2472,8 +2596,8 @@
                     </div>
 
                     <h2>
-                        Built with
-                        <span>purpose.</span>
+                        A small studio.
+                        <span>Careful work.</span>
                     </h2>
 
                 </div>
@@ -2481,16 +2605,11 @@
                 <div class="about-copy">
 
                     <p>
-                        Lynx & Co. Web Studio creates modern
-                        websites for businesses that want to make
-                        a stronger first impression online.
+                        Lynx & Co. is an independent web studio focused on making useful, well-designed websites for small businesses.
                     </p>
 
                     <p>
-                        We believe a website should do more than
-                        simply exist. It should communicate what
-                        makes a business different, build trust,
-                        and give customers a reason to take action.
+                        Good design should make things clearer—not louder. We pay attention to the details, keep communication direct, and build around what each business actually needs.
                     </p>
 
                 </div>
@@ -2510,16 +2629,12 @@
                     </div>
 
                     <h2>
-                        Let's build
-                        something
-                        <span>great.</span>
+                        Have a project
+                        in mind?
                     </h2>
 
                     <p>
-                        Tell us a little about your business and
-                        what you're looking for. We'll use your
-                        answers to understand the project and
-                        determine the right approach.
+                        Share a few details about your business and what you need. We'll take a look and get back to you with a sensible next step.
                     </p>
 
                     <div class="quote-details">
