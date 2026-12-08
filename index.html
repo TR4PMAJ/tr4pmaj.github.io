@@ -501,8 +501,36 @@
 
         .work-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: 1fr;
             gap: 18px;
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        .featured-work {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+        }
+
+        .featured-work .project-preview {
+            height: 100%;
+            min-height: 320px;
+        }
+
+        .featured-work .work-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        @media (max-width: 700px) {
+            .featured-work {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-work .project-preview {
+                min-height: 230px;
+            }
         }
 
         .work-card {
@@ -1395,167 +1423,30 @@
 
                     <article class="service-card">
 
-                        <div class="service-number">
-                            03 / DISCOVERY
-                        </div>
-
-                        <div>
-
-                            <h3>
-                                SEO Setup
-                            </h3>
-
-                            <p>
-                                Essential search optimization that
-                                helps your business get discovered
-                                and makes your website easier to find.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <section id="work">
+                        <div clas<section id="work">
 
             <div class="container">
 
                 <div class="section-header">
 
                     <div class="eyebrow">
-                        Selected Work
+                        Client Work
                     </div>
 
                     <h2>
-                        Projects that
-                        <span>make an impact.</span>
+                        Built for real
+                        <span>businesses.</span>
                     </h2>
 
                     <p>
-                        Website concepts created by Lynx & Co.
-                        for businesses in different industries.
+                        A look at a website created for a real local business.
                     </p>
 
                 </div>
 
                 <div class="work-grid">
 
-                    <article class="work-card">
-
-                        <div class="project-preview cuts">
-
-                            <div class="browser">
-
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span>
-                                    <span class="browser-dot"></span>
-                                    <span class="browser-dot"></span>
-                                </div>
-
-                                <div class="preview-page">
-
-                                    <h4>
-                                        Philly Fresh Cuts
-                                    </h4>
-
-                                    <div class="preview-line"></div>
-                                    <div class="preview-line short"></div>
-                                    <div class="preview-button"></div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="work-info">
-
-                            <div class="work-type">
-                                Barbershop
-                            </div>
-
-                            <h3>
-                                Philly Fresh Cuts
-                            </h3>
-
-                            <p>
-                                A modern website concept built
-                                to give a local barbershop a
-                                stronger online presence.
-                            </p>
-
-                            <a
-                                href="barbershop.html"
-                                class="button"
-                            >
-                                View Demo →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="work-card">
-
-                        <div class="project-preview grill">
-
-                            <div class="browser">
-
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span>
-                                    <span class="browser-dot"></span>
-                                    <span class="browser-dot"></span>
-                                </div>
-
-                                <div class="preview-page">
-
-                                    <h4>
-                                        King's Grill
-                                    </h4>
-
-                                    <div class="preview-line"></div>
-                                    <div class="preview-line short"></div>
-                                    <div class="preview-button"></div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="work-info">
-
-                            <div class="work-type">
-                                Restaurant
-                            </div>
-
-                            <h3>
-                                King's Grill
-                            </h3>
-
-                            <p>
-                                A restaurant website concept
-                                designed to showcase the menu
-                                and bring in more customers.
-                            </p>
-
-                            <a
-                                href="kingsgrill.html"
-                                class="button"
-                            >
-                                View Demo →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="work-card">
+                    <article class="work-card featured-work">
 
                         <div class="project-preview auto">
 
@@ -1570,7 +1461,7 @@
                                 <div class="preview-page">
 
                                     <h4>
-                                        Prime Auto Detail
+                                        Pretty Boy Detailing
                                     </h4>
 
                                     <div class="preview-line"></div>
@@ -1586,23 +1477,26 @@
                         <div class="work-info">
 
                             <div class="work-type">
-                                Auto Detailing
+                                Auto Detailing · Client Website
                             </div>
 
                             <h3>
-                                Prime Auto Detail
+                                Pretty Boy Detailing
                             </h3>
 
                             <p>
-                                A professional website concept
-                                for a mobile car-detailing business.
+                                A custom website built for an auto detailing business,
+                                with service information, booking inquiries, and a
+                                polished online presence.
                             </p>
 
                             <a
-                                href="#contact"
+                                href="https://prettyboy-detailing.com/"
                                 class="button"
+                                target="_blank"
+                                rel="noopener noreferrer"
                             >
-                                Request This Site →
+                                Visit Live Website →
                             </a>
 
                         </div>
