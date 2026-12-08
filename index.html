@@ -2340,38 +2340,47 @@
         }
 
     
-        /* YELLOW MOVING BREAK BETWEEN HERO AND SERVICES */
+        /* FULL-BLEED YELLOW MOVING BREAK */
         .services-marquee {
             position: relative;
             z-index: 2;
-            width: 100%;
+            width: 100vw;
+            max-width: 100vw;
+            margin-left: calc(50% - 50vw);
             overflow: hidden;
-            padding: 19px 0 17px;
+            padding: 21px 0 19px;
             background: #f4d21f;
             color: #101010;
-            border-top: 1px solid #101010;
-            border-bottom: 1px solid #101010;
-            transform: rotate(-1.1deg) scale(1.025);
-            transform-origin: center;
+            border: 0;
+            transform: none;
+            box-sizing: border-box;
         }
         .services-marquee-track {
             display: flex;
-            align-items: center;
             width: max-content;
-            gap: 34px;
+            align-items: center;
             white-space: nowrap;
-            animation: services-marquee-scroll 27s linear infinite;
-            font-size: clamp(.72rem, 1.1vw, .9rem);
+            will-change: transform;
+            animation: services-marquee-scroll 18s linear infinite;
+        }
+        .services-marquee-group {
+            display: flex;
+            flex: 0 0 auto;
+            align-items: center;
+            gap: 34px;
+            padding-right: 34px;
+            white-space: nowrap;
+            font-size: clamp(.78rem, 1.1vw, .95rem);
             font-weight: 900;
             letter-spacing: 2.4px;
         }
-        .services-marquee-track b {
+        .services-marquee-group b {
             font-size: 1.25rem;
             font-weight: 500;
         }
         @keyframes services-marquee-scroll {
-            from { transform: translateX(0); }
-            to { transform: translateX(-50%); }
+            from { transform: translate3d(0,0,0); }
+            to { transform: translate3d(-50%,0,0); }
         }
         .services-marquee:hover .services-marquee-track {
             animation-play-state: paused;
@@ -2380,11 +2389,11 @@
             .services-marquee-track { animation: none; }
         }
         @media (max-width: 600px) {
-            .services-marquee { padding: 15px 0 13px; }
-            .services-marquee-track { gap: 22px; letter-spacing: 1.7px; }
+            .services-marquee { padding: 16px 0 14px; }
+            .services-marquee-group { gap: 22px; padding-right: 22px; letter-spacing: 1.7px; }
         }
-
-    </style>
+        html, body { overflow-x: clip; }
+        </style>
 </head>
 
 <body>
@@ -2516,12 +2525,16 @@
 
         <div class="services-marquee" aria-label="Lynx and Co. design and development">
             <div class="services-marquee-track">
-                <span>GOOD DESIGN GETS NOTICED</span><b>✳</b>
-                <span>BUILT WITH PURPOSE</span><b>✳</b>
-                <span>MADE TO MOVE BUSINESS FORWARD</span><b>✳</b>
-                <span>GOOD DESIGN GETS NOTICED</span><b>✳</b>
-                <span>BUILT WITH PURPOSE</span><b>✳</b>
-                <span>MADE TO MOVE BUSINESS FORWARD</span><b>✳</b>
+                <div class="services-marquee-group">
+                    <span>GOOD DESIGN GETS NOTICED</span><b>✳</b>
+                    <span>BUILT WITH PURPOSE</span><b>✳</b>
+                    <span>MADE TO MOVE BUSINESS FORWARD</span><b>✳</b>
+                </div>
+                <div class="services-marquee-group" aria-hidden="true">
+                    <span>GOOD DESIGN GETS NOTICED</span><b>✳</b>
+                    <span>BUILT WITH PURPOSE</span><b>✳</b>
+                    <span>MADE TO MOVE BUSINESS FORWARD</span><b>✳</b>
+                </div>
             </div>
         </div>
 
