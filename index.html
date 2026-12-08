@@ -2484,6 +2484,170 @@
             .reviews-foot { font-size: .52rem; }
         }
 
+
+        /* LIVE REVIEW FORM + PUBLISHED REVIEWS */
+        .review-content-grid {
+            display: grid;
+            grid-template-columns: .95fr 1.05fr;
+            gap: 5vw;
+            align-items: start;
+            padding: 18px 0 64px;
+        }
+        .review-form-panel, .review-list-panel {
+            min-width: 0;
+        }
+        .review-panel-kicker {
+            color: #746323;
+            font-size: .65rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(0,0,0,.22);
+        }
+        .review-form-panel h3, .review-list-heading h3 {
+            margin: 24px 0 25px;
+            font-size: clamp(1.65rem, 3vw, 2.5rem);
+            line-height: 1;
+            letter-spacing: -.055em;
+        }
+        .review-field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 17px;
+        }
+        .review-field label {
+            color: #292720;
+            font-size: .76rem;
+            font-weight: 800;
+            letter-spacing: .5px;
+        }
+        .review-field label span, .review-field small {
+            color: #777064;
+            font-size: .72rem;
+            font-weight: 500;
+        }
+        .review-field input, .review-field select, .review-field textarea {
+            width: 100%;
+            border: 1px solid rgba(0,0,0,.19);
+            border-radius: 3px;
+            background: rgba(255,255,255,.48);
+            color: #171717;
+            padding: 13px 14px;
+            font: inherit;
+            font-size: .9rem;
+            outline: none;
+        }
+        .review-field textarea { resize: vertical; min-height: 125px; }
+        .review-field input:focus, .review-field select:focus, .review-field textarea:focus {
+            border-color: #927400;
+            box-shadow: 0 0 0 3px rgba(168,137,0,.12);
+        }
+        .review-honeypot {
+            position: absolute !important;
+            left: -10000px !important;
+            width: 1px !important;
+            height: 1px !important;
+            overflow: hidden !important;
+        }
+        .review-submit {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            border: 0;
+            padding: 17px 18px;
+            margin-top: 8px;
+            background: #111;
+            color: #f4c430;
+            font: inherit;
+            font-size: .78rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: background .2s ease, color .2s ease;
+        }
+        .review-submit:hover { background: #302800; color: #fff0a6; }
+        .review-submit:disabled { cursor: wait; opacity: .65; }
+        .review-submit span { font-size: 1.25rem; }
+        .review-form-note {
+            margin-top: 12px;
+            color: #6f695e;
+            font-size: .72rem;
+            line-height: 1.6;
+        }
+        .review-status {
+            min-height: 24px;
+            margin-top: 10px;
+            color: #3e5d2b;
+            font-size: .84rem;
+            font-weight: 700;
+        }
+        .review-status.is-error { color: #a02a20; }
+        .review-list-heading {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 15px;
+        }
+        .review-list-heading h3 { margin-bottom: 26px; }
+        .review-list-heading > span {
+            padding-bottom: 28px;
+            color: #777064;
+            font-size: .58rem;
+            font-weight: 900;
+            letter-spacing: 1.2px;
+            text-align: right;
+        }
+        .approved-reviews {
+            display: grid;
+            gap: 0;
+            border-top: 1px solid rgba(0,0,0,.22);
+        }
+        .review-card {
+            padding: 23px 0;
+            border-bottom: 1px solid rgba(0,0,0,.22);
+        }
+        .review-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+        .review-stars {
+            color: #987800;
+            font-size: .95rem;
+            letter-spacing: 2px;
+        }
+        .review-card time {
+            color: #777064;
+            font-size: .68rem;
+        }
+        .review-card blockquote {
+            margin: 13px 0;
+            color: #25231f;
+            font-size: 1rem;
+            line-height: 1.75;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+        .review-card-author {
+            color: #6a6255;
+            font-size: .76rem;
+            font-weight: 800;
+            letter-spacing: .3px;
+        }
+        .review-card-author span { color: #8b7b4e; font-weight: 500; }
+        .review-loading, .review-empty {
+            padding: 22px 0;
+            color: #6f695e;
+            font-size: .9rem;
+        }
+        @media (max-width: 800px) {
+            .review-content-grid { grid-template-columns: 1fr; gap: 55px; }
+            .review-list-heading h3 { font-size: 2.2rem; }
+        }
+
     </style>
 </head>
 
@@ -2938,19 +3102,67 @@
                     <span class="eyebrow">A good word goes a long way</span>
                     <span class="reviews-index">CLIENT FEEDBACK / 001</span>
                 </div>
+
                 <div class="reviews-layout">
                     <h2>Don't just<br>take <span>our word.</span></h2>
                     <div class="reviews-message">
-                        <p class="reviews-lead">We're making room for the people we've worked with to share their experience.</p>
-                        <p>Every project is a collaboration. If we've built something together, we'd love to hear what you thought of the process and the finished site.</p>
-                        <a href="mailto:majperry2025@gmail.com?subject=Lynx%20%26%20Co.%20Client%20Feedback" class="reviews-link">
-                            <span>Share your experience</span><b>↗</b>
-                        </a>
+                        <p class="reviews-lead">Worked with us? Tell people how it went.</p>
+                        <p>Share an honest account of your experience with Lynx & Co. Every submission is reviewed before it appears on the site.</p>
                     </div>
                 </div>
+
+                <div class="review-content-grid">
+                    <form id="review-form" class="review-form-panel">
+                        <div class="review-panel-kicker">01 / WRITE A REVIEW</div>
+                        <h3>Your experience, in your words.</h3>
+                        <div class="review-field">
+                            <label for="review-name">Your name</label>
+                            <input id="review-name" name="customer_name" type="text" maxlength="80" autocomplete="name" placeholder="Your name" required>
+                        </div>
+                        <div class="review-field">
+                            <label for="review-business">Business name <span>(optional)</span></label>
+                            <input id="review-business" name="business_name" type="text" maxlength="120" autocomplete="organization" placeholder="Your business">
+                        </div>
+                        <div class="review-field">
+                            <label for="review-rating">Your rating</label>
+                            <select id="review-rating" name="rating" required>
+                                <option value="">Choose a rating</option>
+                                <option value="5">★★★★★ — Excellent</option>
+                                <option value="4">★★★★☆ — Very good</option>
+                                <option value="3">★★★☆☆ — Good</option>
+                                <option value="2">★★☆☆☆ — Fair</option>
+                                <option value="1">★☆☆☆☆ — Needs improvement</option>
+                            </select>
+                        </div>
+                        <div class="review-field">
+                            <label for="review-text">Your review</label>
+                            <textarea id="review-text" name="review_text" minlength="10" maxlength="2000" rows="5" placeholder="What was it like working with us?" required></textarea>
+                            <small>10–2,000 characters</small>
+                        </div>
+                        <div class="review-honeypot" aria-hidden="true">
+                            <label for="review-website">Leave this field empty</label>
+                            <input id="review-website" name="website" type="text" tabindex="-1" autocomplete="off">
+                        </div>
+                        <button class="review-submit" type="submit">SUBMIT YOUR REVIEW <span>↗</span></button>
+                        <p class="review-form-note">Your review won't appear publicly until it's approved. Please keep feedback honest and respectful.</p>
+                        <p id="review-form-status" class="review-status" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <div class="review-list-panel">
+                        <div class="review-panel-kicker">02 / FROM OUR CLIENTS</div>
+                        <div class="review-list-heading">
+                            <h3>Words from<br>the work.</h3>
+                            <span>APPROVED REVIEWS</span>
+                        </div>
+                        <div id="approved-reviews" class="approved-reviews" aria-live="polite">
+                            <p class="review-loading">Loading client feedback…</p>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="reviews-foot">
                     <span>REAL CLIENTS. HONEST FEEDBACK.</span>
-                    <span>MORE TO COME</span>
+                    <span>EVERY REVIEW IS MODERATED</span>
                 </div>
             </div>
         </section>
@@ -3205,6 +3417,95 @@
         </div>
 
     </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+        (() => {
+            const SUPABASE_URL = "https://ffcnzrdhstkryjvdxbvz.supabase.co";
+            const SUPABASE_KEY = "sb_publishable_kD95Cv3u59xPXQvZi-b_Jg_uHteDV3q";
+            const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+            const reviewForm = document.getElementById("review-form");
+            const reviewStatus = document.getElementById("review-form-status");
+            const approvedReviews = document.getElementById("approved-reviews");
+
+            const escapeText = (value) => String(value ?? "").replace(/[&<>"']/g, char => ({
+                "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+            })[char]);
+
+            const formatDate = (value) => new Intl.DateTimeFormat("en-US", {
+                month: "long", year: "numeric"
+            }).format(new Date(value));
+
+            async function loadApprovedReviews() {
+                const { data, error } = await client
+                    .from("reviews")
+                    .select("id, customer_name, business_name, rating, review_text, created_at")
+                    .eq("status", "approved")
+                    .order("created_at", { ascending: false })
+                    .limit(20);
+
+                if (error) {
+                    approvedReviews.innerHTML = '<p class="review-empty">Client feedback is temporarily unavailable. Please check back soon.</p>';
+                    return;
+                }
+
+                if (!data || data.length === 0) {
+                    approvedReviews.innerHTML = '<p class="review-empty">No published reviews yet. Be the first to share your experience.</p>';
+                    return;
+                }
+
+                approvedReviews.innerHTML = data.map(review => {
+                    const stars = "★".repeat(review.rating) + "☆".repeat(5 - review.rating);
+                    const business = review.business_name
+                        ? ' <span>· ' + escapeText(review.business_name) + '</span>'
+                        : "";
+                    return '<article class="review-card">' +
+                        '<div class="review-card-top"><span class="review-stars" aria-label="' + review.rating + ' out of 5 stars">' + stars + '</span>' +
+                        '<time datetime="' + escapeText(review.created_at) + '">' + escapeText(formatDate(review.created_at)) + '</time></div>' +
+                        '<blockquote>' + escapeText(review.review_text) + '</blockquote>' +
+                        '<div class="review-card-author">' + escapeText(review.customer_name) + business + '</div>' +
+                        '</article>';
+                }).join("");
+            }
+
+            if (reviewForm) {
+                reviewForm.addEventListener("submit", async (event) => {
+                    event.preventDefault();
+                    if (document.getElementById("review-website").value.trim()) return;
+
+                    const button = reviewForm.querySelector("button[type='submit']");
+                    const formData = new FormData(reviewForm);
+                    const review = {
+                        customer_name: String(formData.get("customer_name") || "").trim(),
+                        business_name: String(formData.get("business_name") || "").trim() || null,
+                        rating: Number(formData.get("rating")),
+                        review_text: String(formData.get("review_text") || "").trim()
+                    };
+
+                    reviewStatus.textContent = "";
+                    reviewStatus.classList.remove("is-error");
+                    button.disabled = true;
+                    button.textContent = "SENDING…";
+
+                    const { error } = await client.from("reviews").insert(review);
+                    button.disabled = false;
+                    button.innerHTML = 'SUBMIT YOUR REVIEW <span>↗</span>';
+
+                    if (error) {
+                        reviewStatus.textContent = "Something went wrong. Please try again in a moment.";
+                        reviewStatus.classList.add("is-error");
+                        return;
+                    }
+
+                    reviewForm.reset();
+                    reviewStatus.textContent = "Thank you — your review has been received and is awaiting approval.";
+                });
+            }
+
+            loadApprovedReviews();
+        })();
+    </script>
 
     <script>
 
