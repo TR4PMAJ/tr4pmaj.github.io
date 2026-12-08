@@ -1874,6 +1874,91 @@
             }
         }
 
+    
+        /* CLIENT WORK — LARGER, SIMPLER RESPONSIVE FEATURE */
+        #work .client-feature {
+            width: 100%;
+            max-width: 1120px;
+            margin: 0 auto;
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+            min-height: 560px;
+        }
+        #work .client-art {
+            min-height: 560px;
+            padding: 30px;
+        }
+        #work .client-copy {
+            padding: clamp(36px, 5vw, 76px);
+        }
+        #work .client-copy h3 {
+            font-size: clamp(3rem, 5vw, 5rem);
+        }
+        @media screen and (max-width: 760px) {
+            #work .section-header {
+                width: 100%;
+                max-width: 100%;
+            }
+            #work .section-header h2 {
+                font-size: clamp(2.15rem, 10vw, 3.4rem) !important;
+                line-height: .92;
+                letter-spacing: -.065em;
+            }
+            #work .section-header h2 span {
+                display: block;
+            }
+            #work .client-feature {
+                display: grid !important;
+                grid-template-columns: minmax(0, 1fr) !important;
+                grid-template-rows: auto auto;
+                width: 100% !important;
+                max-width: 100% !important;
+                min-width: 0 !important;
+                min-height: 0 !important;
+                height: auto !important;
+            }
+            #work .client-art {
+                width: 100% !important;
+                min-width: 0 !important;
+                min-height: 330px !important;
+                height: 330px !important;
+                padding: 22px !important;
+            }
+            #work .client-art-center strong {
+                font-size: clamp(7rem, 27vw, 9rem) !important;
+            }
+            #work .client-copy {
+                width: 100% !important;
+                min-width: 0 !important;
+                min-height: 360px;
+                padding: 34px 26px !important;
+                box-sizing: border-box !important;
+            }
+            #work .client-copy h3 {
+                font-size: clamp(3rem, 13vw, 4rem) !important;
+                line-height: .9;
+            }
+            #work .client-copy p {
+                max-width: 100%;
+                font-size: 1rem;
+                line-height: 1.75;
+            }
+            #work .client-copy-meta,
+            #work .client-link,
+            #work .client-copy-foot {
+                width: 100% !important;
+                min-width: 0 !important;
+            }
+        }
+        @media screen and (max-width: 380px) {
+            #work .section-header h2 {
+                font-size: clamp(2rem, 9.5vw, 2.7rem) !important;
+            }
+            #work .client-art { min-height: 285px !important; height: 285px !important; }
+            #work .client-art-center strong { font-size: 6.4rem !important; }
+            #work .client-copy { padding: 30px 20px !important; }
+            #work .client-copy h3 { font-size: 2.8rem !important; }
+        }
+
     </style>
 </head>
 
