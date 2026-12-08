@@ -2875,7 +2875,87 @@
             .quote-form { padding: 19px 16px; }
         }
 
-    </style>
+    
+        /* HERO MOBILE ALIGNMENT — override earlier art-direction grid rules */
+        @media (max-width: 700px) {
+            .hero {
+                display: block !important;
+                width: 100%;
+                min-height: 0 !important;
+                height: auto !important;
+                overflow: hidden;
+            }
+            .hero-content {
+                display: block !important;
+                width: 90% !important;
+                max-width: 90% !important;
+                margin: 0 auto !important;
+                padding: 48px 0 42px !important;
+                box-sizing: border-box !important;
+            }
+            .hero-copy {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                min-width: 0 !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                position: relative;
+                left: auto !important;
+                right: auto !important;
+                transform: none !important;
+            }
+            .hero-copy .eyebrow {
+                max-width: 100%;
+                white-space: normal;
+                overflow-wrap: anywhere;
+            }
+            .hero h1 {
+                width: 100% !important;
+                max-width: 100% !important;
+                margin: 26px 0 22px !important;
+                font-size: clamp(2.75rem, 11vw, 4rem) !important;
+                line-height: .98 !important;
+                letter-spacing: -.055em !important;
+                overflow-wrap: normal !important;
+                word-break: normal !important;
+            }
+            .hero-description,
+            .lynx-tagline {
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            .hero-actions {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                gap: 12px;
+            }
+            .hero-actions .button {
+                width: 100% !important;
+                box-sizing: border-box;
+            }
+            .hero-bottom {
+                width: 100%;
+                margin-top: 28px !important;
+            }
+            .hero-index {
+                position: static !important;
+                width: 90% !important;
+                max-width: 90% !important;
+                margin: 18px auto 0 !important;
+                padding: 0 !important;
+                box-sizing: border-box;
+            }
+            .hero-art {
+                width: 90% !important;
+                max-width: 90% !important;
+                margin: 0 auto 38px !important;
+                box-sizing: border-box;
+            }
+        }
+
+</style>
 </head>
 
 <body>
